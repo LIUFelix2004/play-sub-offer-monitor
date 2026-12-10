@@ -1,0 +1,16 @@
+# snapshots 目录存放每次跑出来的快照
+# 快照里只有商品形状和价格，不包含任何令牌或账号信息
+snapshots/
+
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地目录文件（每个人都有自己的一份）
+catalog.json
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
