@@ -1,0 +1,43 @@
+{
+  "currency": "HKD",
+  "source": "Google One 实测 2026-12-08（VMOS 云机 / Android 13 / Billing 9.1.0）",
+  "note": "脱敏后的商品目录样本。价格已按实际观察填充，用于离线跑通监控流程。",
+  "products": [
+    {
+      "id": "g1.30gb",
+      "base_plan": "monthly",
+      "offer_id": "",
+      "phases": [{"price": 15, "period": "P1M", "cycles": 0}]
+    },
+    {
+      "id": "g1.2tb",
+      "base_plan": "monthly",
+      "offer_id": "1month_eft",
+      "phases": [
+        {"price": 0, "period": "P1M", "cycles": 1},
+        {"price": 79, "period": "P1M", "cycles": 0}
+      ]
+    },
+    {
+      "id": "g1.2tb.ai",
+      "base_plan": "monthly",
+      "offer_id": "6months_eft",
+      "phases": [
+        {"price": 0, "period": "P6M", "cycles": 1},
+        {"price": 158, "period": "P1M", "cycles": 0}
+      ]
+    },
+    {
+      "id": "g1.20tb.v2",
+      "base_plan": "monthly",
+      "offer_id": "",
+      "phases": [{"price": 799, "period": "P1M", "cycles": 0}]
+    },
+    {
+      "id": "g1.ai.pro",
+      "base_plan": "monthly",
+      "offer_id": "",
+      "phases": [{"price": 1588, "period": "P1M", "cycles": 0}]
+    }
+  ]
+}
